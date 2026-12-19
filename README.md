@@ -8,6 +8,8 @@ I’m open to **engineering roles and funded master’s research** in embedded s
 
 [Portfolio](https://aamiralimashori.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/aamiralimashori/) · [All eight projects](https://github.com/aamiralimashori/engineering-projects)
 
+**[Try all eight demos offline](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip)** · Extract the ZIP and open `demos.html` in your browser.
+
 ## [RefriScan](https://github.com/aamiralimashori/refriscan)
 
 I worked on appliance diagnostics during my graduate traineeship. RefriScan belongs to Dawlance.
@@ -22,8 +24,8 @@ I helped build and test an assistive learning prototype with my final-year team 
 | --- | --- |
 | [Refrigerator test analysis](https://github.com/aamiralimashori/engineering-projects/tree/main/performance-test) | Compare two simulated temperature traces and see why one test takes longer to finish. |
 | [IoT monitoring](https://github.com/aamiralimashori/iot-health-monitoring#try-it-without-sensors) | Replay a sensor dropout without connecting hardware. |
-| [Arduino lighting](https://github.com/aamiralimashori/arduino-lights-automation/tree/main/motion_light) | See what happens when a motion sensor triggers just before the light switches off. |
-| [Edge NLP](https://github.com/aamiralimashori/edge-nlp-customer-feedback) | Try a model trained on film reviews against customer feedback. This project placed third in MUET’s departmental Edge AI competition. |
+| [Arduino lighting](https://github.com/aamiralimashori/arduino-lights-automation) | See what happens when a motion sensor triggers just before the light switches off. |
+| [Edge NLP](https://github.com/aamiralimashori/edge-nlp-customer-feedback) | Try a short review in the browser or run the CNN–LSTM in Python. The original project placed third in MUET’s departmental Edge AI competition. |
 
 ## Education and IEEE
 
