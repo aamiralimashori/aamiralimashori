@@ -1,31 +1,32 @@
 # Aamir Ali
 
-**Electronic engineer · Embedded systems, robotics and edge AI · Pakistan**
+**Electronic engineer · Embedded systems, IoT and edge AI · Pakistan**
 
 I work on embedded systems and assistive technology. My projects include a university team project in Braille education and an industrial traineeship at Dawlance.
 
-[All eight projects](https://github.com/aamiralimashori/engineering-projects) · [Portfolio](https://aamiralimashori.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/aamiralimashori/)
+I’m open to **engineering roles and funded master’s research** in embedded systems, automation and assistive technology.
 
-## Selected projects
+[Portfolio](https://aamiralimashori.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/aamiralimashori/) · [All eight projects](https://github.com/aamiralimashori/engineering-projects)
 
-| Project | My contribution |
+## [RefriScan](https://github.com/aamiralimashori/refriscan)
+
+I worked on appliance diagnostics during my graduate traineeship. RefriScan belongs to Dawlance.
+
+## [BraillePlayAI](https://github.com/aamiralimashori/braillegenai)
+
+I helped build and test an assistive learning prototype with my final-year team at MUET. The project was supported through EPICS in IEEE.
+
+## More work you can try
+
+| Project | What to look for |
 | --- | --- |
-| [BraillePlayAI](https://github.com/aamiralimashori/braillegenai) | Assistive learning project with my team at MUET. |
-| [RefriScan](https://github.com/aamiralimashori/refriscan) | Appliance diagnostics during my graduate traineeship. The project belongs to Dawlance. |
-| [Refrigerator test analysis](https://github.com/aamiralimashori/engineering-projects/tree/main/performance-test) | I built a Python and Streamlit dashboard at Dawlance to compare test runs and estimate how long each unit needed on the test bench. The public demo uses simulated readings. |
-| [Edge NLP](https://github.com/aamiralimashori/edge-nlp-customer-feedback) | I trained a CNN–LSTM on movie reviews and tried it on customer feedback. The project placed third in my department’s Edge AI competition at MUET. |
-
-## A question I want to study
-
-How can an assistive tool give learners feedback they find useful?
-
-## Try the code
-
-- **Python** · [Compare two simulated test runs](https://github.com/aamiralimashori/engineering-projects/tree/main/performance-test#run-locally) or [check whether a controller reading is stale](https://github.com/aamiralimashori/refriscan#try-a-read-only-example).
-- **Arduino and C++** · [Replay a sensor dropout](https://github.com/aamiralimashori/iot-health-monitoring#try-it-without-sensors) or [run a motion-activated light](https://github.com/aamiralimashori/arduino-lights-automation/tree/main/motion_light).
+| [Refrigerator test analysis](https://github.com/aamiralimashori/engineering-projects/tree/main/performance-test) | Compare two simulated temperature traces and see why one test takes longer to finish. |
+| [IoT monitoring](https://github.com/aamiralimashori/iot-health-monitoring#try-it-without-sensors) | Replay a sensor dropout without connecting hardware. |
+| [Arduino lighting](https://github.com/aamiralimashori/arduino-lights-automation/tree/main/motion_light) | See what happens when a motion sensor triggers just before the light switches off. |
+| [Edge NLP](https://github.com/aamiralimashori/edge-nlp-customer-feedback) | Try a model trained on film reviews against customer feedback. This project placed third in MUET’s departmental Edge AI competition. |
 
 ## Education and IEEE
 
-I graduated in Electronic Engineering from Mehran University of Engineering and Technology in Jamshoro. I served as Chair of the IEEE MUET Student Branch and taught robotics at Isra Foundation Schools.
+I graduated in Electronic Engineering from Mehran University of Engineering and Technology, Jamshoro. I chaired the IEEE MUET Student Branch and taught robotics at Isra Foundation Schools.
 
 [IEEE Karachi Section awards](https://www.linkedin.com/feed/update/urn:li:activity:7423653590507905024/)
